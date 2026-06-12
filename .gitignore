@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+qdrant_storage/
+.env
+data/
+agent.py
+agent_V2.py
+query_V0.py
+agent_google_search.py
+test.ipynb
